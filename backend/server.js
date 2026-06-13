@@ -45,7 +45,7 @@ app.set("io", io);
 app.get("/", (req, res) => {
     res.send("API is running");
 });
-
+//http://localhost:5000/api/users/register
 app.use("/api/users", userRoutes);
 app.use("/api/sessions", sessionRoutes);
 
